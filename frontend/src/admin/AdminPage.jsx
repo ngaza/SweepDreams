@@ -1,7 +1,7 @@
 import React from "react";
-import WorkerAccounts from "../components/WorkerAccounts.jsx";
-import BookingHistory from "../components/BookingHistory.jsx";
-import { pesos, clock } from "../utils/format.js";
+import WorkerAccounts from "./WorkerAccounts.jsx";
+import BookingHistory from "../shared/BookingHistory.jsx";
+import { pesos, clock } from "../shared/format.js";
 export default function AdminPage({
   config,
   rows,

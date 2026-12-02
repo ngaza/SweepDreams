@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-import { clock, pesos } from "../utils/format.js";
+import { clock, pesos } from "./format.js";
 function HistoryItem({ booking: b, renderBooking }) {
   const [open, setOpen] = useState(false);
   return (

@@ -1,7 +1,7 @@
 import React from "react";
 
-import { pesos } from "../utils/format.js";
-import ServiceIcon from "../components/ServiceIcon.jsx";
+import { pesos } from "../shared/format.js";
+import ServiceIcon from "./ServiceIcon.jsx";
 export default function HomeView({
   config,
   booking,

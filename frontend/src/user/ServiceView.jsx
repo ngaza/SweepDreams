@@ -1,6 +1,6 @@
 import React from "react";
 
-import { pesos } from "../utils/format.js";
+import { pesos } from "../shared/format.js";
 export default function ServiceView({ config, serviceId, go, setStep }) {
   const s =
     config.services.find((x) => x.id === serviceId) || config.services[0];

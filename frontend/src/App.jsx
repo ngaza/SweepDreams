@@ -1,19 +1,19 @@
-import WelcomePage from "./pages/WelcomePage.jsx";
-import BookingPage from "./pages/BookingPage.jsx";
-import TrackingPage from "./pages/TrackingPage.jsx";
-import AdminPage from "./pages/AdminPage.jsx";
-import CleanerView from "./pages/CleanerView.jsx";
-import AdminLogin from "./pages/AdminLogin.jsx";
-import AuthView from "./pages/AuthView.jsx";
-import ServiceView from "./pages/ServiceView.jsx";
-import HomeView from "./pages/HomeView.jsx";
+import WelcomePage from "./user/WelcomePage.jsx";
+import BookingPage from "./user/BookingPage.jsx";
+import TrackingPage from "./user/TrackingPage.jsx";
+import AdminPage from "./admin/AdminPage.jsx";
+import CleanerView from "./cleaner/CleanerView.jsx";
+import AdminLogin from "./admin/AdminLogin.jsx";
+import AuthView from "./shared/AuthView.jsx";
+import ServiceView from "./user/ServiceView.jsx";
+import HomeView from "./user/HomeView.jsx";
 import React from "react";
-import "./styles/style.css";
-import "./styles/mobile.css";
-import Navigation from "./components/Navigation.jsx";
-import { useAppState } from "./hooks/useAppState.js";
-import "./styles/responsive.css";
-import "./styles/quality.css";
+import "./shared/styles/style.css";
+import "./shared/styles/mobile.css";
+import Navigation from "./shared/Navigation.jsx";
+import { useAppState } from "./shared/useAppState.js";
+import "./shared/styles/responsive.css";
+import "./shared/styles/quality.css";
 
 function LoadingScreen() {
   return (

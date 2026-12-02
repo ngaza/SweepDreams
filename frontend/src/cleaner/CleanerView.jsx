@@ -1,8 +1,8 @@
-import BookingHistory from "../components/BookingHistory.jsx";
-import { prepareProofPhoto } from "../utils/proofPhoto.js";
+import BookingHistory from "../shared/BookingHistory.jsx";
+import { prepareProofPhoto } from "./proofPhoto.js";
 import React, { useEffect, useState } from "react";
-import { api } from "../api/client.js";
-import { pesos, clock } from "../utils/format.js";
+import { api } from "../services/client.js";
+import { pesos, clock } from "../shared/format.js";
 export default function CleanerView({ config }) {
   const [rows, setRows] = useState([]),
     [area, setArea] = useState(""),

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { api } from "../api/client.js";
+import { api } from "../services/client.js";
 
 export default function WorkerAccounts({ adminKey }) {
   const [form, setForm] = useState({ name: "", email: "", password: "" }),

@@ -1,11 +1,11 @@
 import { useState, useEffect } from "react";
-import { api } from "../api/client.js";
+import { api } from "../services/client.js";
 import {
   ROUTES,
   PROTECTED_ROUTES,
   INITIAL_BOOKING_FORM,
   ADMIN_POLL_INTERVAL_MS,
-} from "../const.js";
+} from "./const.js";
 
 function readRoute() {
   const id = location.hash.slice(1);

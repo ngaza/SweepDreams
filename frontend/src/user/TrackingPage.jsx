@@ -1,6 +1,6 @@
 import React from "react";
-import { api } from "../api/client.js";
-import { pesos, clock } from "../utils/format.js";
+import { api } from "../services/client.js";
+import { pesos, clock } from "../shared/format.js";
 export default function TrackingPage({
   accountBookings,
   booking,

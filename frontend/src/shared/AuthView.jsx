@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { api } from "../api/client.js";
+import { api } from "../services/client.js";
 
 export default function AuthView({
   mode,

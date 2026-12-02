@@ -1,7 +1,7 @@
 import React from "react";
-import Calendar from "../components/Calendar.jsx";
-import { api } from "../api/client.js";
-import { pesos, clock } from "../utils/format.js";
+import Calendar from "./Calendar.jsx";
+import { api } from "../services/client.js";
+import { pesos, clock } from "../shared/format.js";
 export default function BookingPage({
   config,
   svc,
